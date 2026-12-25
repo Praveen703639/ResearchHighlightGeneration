@@ -1,6 +1,149 @@
-# Research Highlight Generation from Scientific Papers Using Transformer-Based Text Summarization
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!-- RESEARCH HIGHLIGHT GENERATION — NLP / TRANSFORMER ENGINEERING SHOWCASE -->
+<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
-## 1. Project Overview
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&text=RESEARCH%20HIGHLIGHT&fontSize=46&fontColor=00F3FF&stroke=00F3FF&strokeWidth=2&desc=SCIENTIFIC%20NLP%20%7C%20TRANSFORMERS%20%7C%20TEXT%20SUMMARIZATION&descAlignY=68&descSize=15&theme=matrix" width="100%" alt="Research Highlight Generation banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=900&color=00F3FF&center=true&vCenter=true&width=1000&lines=Scientific+Research+Highlight+Generation;Fine-Tuned+FLAN-T5-Small+%7C+SciTLDR-A;Transformer+Training+%7C+ROUGE+Evaluation+%7C+Statistical+Analysis;PDF+Extraction+%7C+Streamlit+%7C+Automated+Testing;An+End-to-End+NLP+Research+Engineering+Project" alt="Project typing animation"/>
+
+<br>
+
+[![Python](https://img.shields.io/badge/PYTHON-3.13-0E1128?style=for-the-badge&logo=python&logoColor=00F3FF)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PYTORCH-2.14-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Transformers](https://img.shields.io/badge/HUGGING%20FACE-TRANSFORMERS-FFD21E?style=for-the-badge&logo=huggingface&logoColor=111111)](https://huggingface.co/docs/transformers/)
+[![Streamlit](https://img.shields.io/badge/STREAMLIT-APP-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![PyMuPDF](https://img.shields.io/badge/PYMUPDF-PDF%20EXTRACTION-2C3E50?style=for-the-badge)](https://pymupdf.readthedocs.io/)
+[![Pytest](https://img.shields.io/badge/PYTEST-26%2F26%20PASSED-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
+[![Coverage](https://img.shields.io/badge/COVERAGE-99%25-00F3FF?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/PROJECT-ACADEMIC%20MINOR-00F3FF?style=for-the-badge)](#)
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="section divider"/>
+
+<div align="center">
+
+## ⚡ PROJECT AT A GLANCE
+
+| 3,229 | 618 | 5 | 4 | 26/26 |
+|:---:|:---:|:---:|:---:|:---:|
+| Dataset Examples | Test Papers | Training Epochs | Beam Width | Tests Passed |
+
+</div>
+
+> **An end-to-end NLP system that fine-tunes FLAN-T5-small on SciTLDR-A to generate concise highlights from scientific papers, evaluates improvements against the pretrained baseline, and exposes the trained model through a Streamlit application with PDF text extraction.**
+
+### 🧰 TECH STACK
+
+| Area | Technology |
+|---|---|
+| Language | Python 3.13 |
+| Deep Learning | PyTorch |
+| Transformer | Google FLAN-T5-small |
+| Model Ecosystem | Hugging Face Transformers and Datasets |
+| Dataset | SciTLDR-A |
+| Evaluation | ROUGE-1, ROUGE-2, ROUGE-L |
+| Statistical Analysis | Paired per-paper comparison and bootstrap confidence interval |
+| User Interface | Streamlit |
+| PDF Processing | PyMuPDF |
+| Quality Assurance | pytest and pytest-cov |
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="section divider"/>
+
+## 📊 RESULTS DASHBOARD
+
+All values below are from the documented evaluation on the **618-example SciTLDR-A test split**.
+
+<div align="center">
+
+| METRIC | BASELINE F1 | FINE-TUNED F1 | RELATIVE IMPROVEMENT |
+|:---|---:|---:|---:|
+| **ROUGE-1** | 0.3802 | **0.4380** | **+15.20%** |
+| **ROUGE-2** | 0.1798 | **0.2277** | **+26.64%** |
+| **ROUGE-L** | 0.3067 | **0.3699** | **+20.61%** |
+
+</div>
+
+### 🔬 Paired ROUGE-L Analysis
+
+| Observation | Result |
+|---|---:|
+| Test examples improved | 386 (62.46%) |
+| Test examples regressed | 161 (26.05%) |
+| Unchanged examples | 71 (11.49%) |
+| Mean paired improvement | +0.0632 |
+| 95% bootstrap confidence interval | [0.0524, 0.0741] |
+| Bootstrap iterations | 10,000 |
+
+> ROUGE measures lexical overlap. These results do not independently establish factual correctness, semantic quality, or human preference.
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="section divider"/>
+
+## 🧬 END-TO-END PIPELINE
+
+~~~text
+              SCIENTIFIC PAPERS — SciTLDR-A
+                           |
+                           v
+                 DATA VALIDATION
+                           |
+                           v
+              PREPROCESSING + TOKENIZATION
+                           |
+                           v
+                  FLAN-T5-SMALL
+                           |
+                           v
+                 MODEL FINE-TUNING
+                           |
+                           v
+              BASELINE + TEST INFERENCE
+                           |
+                           v
+                ROUGE EVALUATION
+                           |
+                           v
+              PAIRED STATISTICAL ANALYSIS
+                           |
+                           v
+                 TRAINED PREDICTOR
+                           |
+                 +---------+---------+
+                 |                   |
+                 v                   v
+          SCIENTIFIC TEXT         PDF UPLOAD
+                 |                   |
+                 +---------+---------+
+                           |
+                           v
+                GENERATED HIGHLIGHT
+                           |
+                           v
+                 STREAMLIT INTERFACE
+~~~
+
+### 📚 QUICK NAVIGATION
+
+- [Project Overview](#-01-project-overview)
+- [Model and Dataset](#-02-model-and-dataset)
+- [Project Structure](#-03-project-structure)
+- [Environment Setup](#-04-environment-setup)
+- [Dataset Preparation](#-05-dataset-preparation)
+- [Model Training](#-06-model-training)
+- [Model Evaluation](#-07-model-evaluation)
+- [Baseline Comparison](#-08-baseline-comparison)
+- [Statistical Analysis](#-09-statistical-analysis)
+- [Streamlit Application](#-10-streamlit-application)
+- [Automated Testing](#-11-automated-testing)
+- [Limitations and Future Work](#-12-limitations-and-future-work)
+- [Reproducibility](#-13-reproducibility)
+- [Project Information](#-14-project-information)
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="section divider"/>
+
+## 🧠 01. PROJECT OVERVIEW
 
 This project develops an automated research highlight generation system using a fine-tuned FLAN-T5-small transformer model.
 
@@ -18,7 +161,7 @@ The system accepts scientific paper text or a text-based PDF and generates a con
 - Streamlit-based user interface.
 - Automated unit and application tests.
 
-## 2. Model and Dataset
+## 🧬 02. MODEL AND DATASET
 
 | Component | Details |
 |---|---|
@@ -56,7 +199,7 @@ Multiple reference highlights are preserved where available.
 - Applies source and target truncation where required.
 - Retains the title as metadata rather than model input.
 
-## 3. Project Structure
+## 📁 03. PROJECT STRUCTURE
 
 ```text
 ResearchHighlightGeneration/
@@ -125,7 +268,7 @@ ResearchHighlightGeneration/
 |-- .gitignore
 ```
 
-## 4. Environment Setup
+## ⚙️ 04. ENVIRONMENT SETUP
 
 ### Requirements
 
@@ -166,7 +309,7 @@ python -m pip --version
 
 The development requirements file installs the project dependencies along with pytest and pytest-cov for automated testing.
 
-## 5. Dataset Preparation
+## 🗂️ 05. DATASET PREPARATION
 
 The project uses the SciTLDR-A dataset. Place the following files in `data/raw/SciTLDR-A/`:
 
@@ -201,7 +344,7 @@ Tokenize the processed splits using the FLAN-T5 tokenizer. Tokenized datasets ar
 ```
 
 The tokenization script does not overwrite existing tokenized splits. Inspect existing generated data before rerunning tokenization.
-## 6. Model Training
+## 🚀 06. MODEL TRAINING
 
 The project fine-tunes google/flan-t5-small for research highlight generation.
 
@@ -224,7 +367,7 @@ Start training:
 .\.venv\Scripts\python.exe -m src.training.train
 ```
 
-## 7. Model Evaluation
+## 📊 07. MODEL EVALUATION
 
 The fine-tuned model is evaluated on the SciTLDR-A test split containing 618 papers. Predictions use deterministic beam search with 4 beams and a maximum of 96 new tokens.
 
@@ -283,7 +426,7 @@ Both prediction-generation scripts refuse to overwrite existing prediction files
 Scores use best-reference ROUGE, with independent best-reference selection for each metric.
 
 Evaluation outputs are saved under `outputs/flan_t5_small/evaluation/`.
-## 8. Baseline Comparison
+## 🔬 08. BASELINE COMPARISON
 
 The fine-tuned model is compared against the original pretrained `google/flan-t5-small` model using the same 618 test examples and decoding configuration.
 
@@ -297,7 +440,7 @@ Fine-tuning improved F1 scores across all three ROUGE metrics. These results mea
 
 Baseline predictions and comparison results are stored under `outputs/flan_t5_small/evaluation/`.
 
-## 9. Statistical Analysis
+## 📐 09. STATISTICAL ANALYSIS
 
 A paired per-paper comparison was performed across all 618 test examples using ROUGE-L F1 scores.
 
@@ -316,7 +459,7 @@ The confidence interval excludes zero, indicating a positive average ROUGE-L imp
 
 Statistical analysis outputs are saved under `outputs/flan_t5_small/evaluation/`.
 
-## 10. Streamlit Web Application
+## 🖥️ 10. STREAMLIT APPLICATION
 
 The project includes an interactive Streamlit application for generating research highlights from pasted scientific text or uploaded PDF documents.
 
@@ -339,7 +482,7 @@ Open http://localhost:8501 in your browser.
 
 The trained model must be available in `outputs/flan_t5_small/final_model/` before launching the application.
 
-## 11. Automated Testing
+## 🧪 11. AUTOMATED TESTING
 
 The project includes automated unit and application tests using pytest. The test suite covers PDF extraction, prediction logic, model initialization, input validation, and Streamlit application behavior.
 
@@ -358,7 +501,7 @@ Run the complete test suite with coverage:
 
 An HTML coverage report is generated in the `htmlcov/` directory.
 
-## 12. Limitations and Future Work
+## ⚠️ 12. LIMITATIONS AND FUTURE WORK
 
 ### Current Limitations
 - The model uses a maximum source length of 512 tokens, so longer papers or abstracts may be truncated.
@@ -375,7 +518,7 @@ An HTML coverage report is generated in the `htmlcov/` directory.
 - Expand evaluation to additional scientific summarization datasets.
 - Investigate techniques to reduce information loss and improve performance on difficult examples.
 
-## 13. Reproducibility
+## 🔁 13. REPRODUCIBILITY
 
 For reproducible experiments, the project uses a fixed random seed of 42 and a documented training configuration.
 
@@ -387,14 +530,14 @@ To reproduce the workflow:
 5. Generate test predictions and calculate ROUGE metrics.
 6. Run the baseline comparison and statistical analysis scripts.
 
-To resume training from the best saved checkpoint:
+To resume training from the selected saved checkpoint:
 
 ```powershell
 .\.venv\Scripts\python.exe -m src.training.train --resume-from-checkpoint "outputs\flan_t5_small\checkpoints\checkpoint-996"
 ```
 The trained model weights and checkpoints are large generated artifacts and are not included in the source repository. They must be generated through training or supplied separately.
 
-## 14. Project Information
+## 👨‍💻 14. PROJECT INFORMATION
 
 **Project Title:** Research Highlight Generation from Scientific Papers Using Transformer-Based Text Summarization
 
