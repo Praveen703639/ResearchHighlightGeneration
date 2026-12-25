@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 import torch
@@ -13,30 +12,47 @@ class ResearchHighlightPredictor:
     MAX_NEW_TOKENS = 96
     NUM_BEAMS = 4
 
+    HF_MODEL_ID = (
+        "PraveenBhai/research-highlight-generation-flan-t5-small"
+    )
+
     def __init__(self, model_dir=None):
         project_root = Path(__file__).resolve().parents[2]
 
-        self.model_dir = Path(
-            model_dir
-            if model_dir is not None
-            else project_root / "outputs" / "flan_t5_small" / "final_model"
-        )
+        if model_dir is not None:
+            self.model_dir = Path(model_dir)
 
-        if not self.model_dir.is_dir():
-            raise FileNotFoundError(
-                f"Fine-tuned model directory not found: {self.model_dir}"
+            if not self.model_dir.is_dir():
+                raise FileNotFoundError(
+                    f"Fine-tuned model directory not found: {self.model_dir}"
+                )
+
+            model_source = str(self.model_dir)
+
+        else:
+            local_model_dir = (
+                project_root / "outputs" / "flan_t5_small" / "final_model"
             )
+
+            if local_model_dir.is_dir():
+                self.model_dir = local_model_dir
+                model_source = str(local_model_dir)
+            else:
+                self.model_dir = None
+                model_source = self.HF_MODEL_ID
+
+        self.model_source = model_source
 
         self.device = torch.device(
             "cuda" if torch.cuda.is_available() else "cpu"
         )
 
         self.tokenizer = AutoTokenizer.from_pretrained(
-            str(self.model_dir)
+            model_source
         )
 
         self.model = AutoModelForSeq2SeqLM.from_pretrained(
-            str(self.model_dir)
+            model_source
         )
 
         self.model.to(self.device)
