@@ -1,0 +1,471 @@
+{
+    "classification_epsilon": 1e-12,
+    "classification_rule": "improved if delta > epsilon; regressed if delta < -epsilon; otherwise unchanged",
+    "evaluated_papers": 618,
+    "improved_papers": 386,
+    "regressed_papers": 161,
+    "unchanged_papers": 71,
+    "mean_baseline_rougeL_f1": 0.3067297286038231,
+    "mean_finetuned_rougeL_f1": 0.36990553118657116,
+    "mean_rougeL_f1_delta": 0.06317580258274808,
+    "top_10_improvements": [
+        {
+            "paper_id": "B1g6XnCcKQ",
+            "title": "Object-Contrastive Networks: Unsupervised Object Representations",
+            "baseline_rougeL_f1": 0.10810810810810811,
+            "finetuned_rougeL_f1": 0.9333333333333333,
+            "rougeL_f1_delta": 0.8252252252252252,
+            "baseline_prediction": "Unsupervised embeddings enable robots to self-supervise in previously unseen environments.",
+            "finetuned_prediction": "We present an unsupervised approach for learning disentangled representations of objects entirely from unlabeled monocular videos.",
+            "references": [
+                "An unsupervised approach for learning disentangled representations of objects entirely from unlabeled monocular videos.",
+                "Designs a feature representation from video sequences captured from a scene from different view points.",
+                "Proposal for an unsupervised representation learning method for visual inputs that incorporates a metric learning approach pulling nearest neighbor pairs of image patches close in embedding space while pushing apart other pairs.",
+                "This paper explores self-supervised learning of object representations, with the main idea to encourage objects with similar features to get further ‘attracted’ to each other."
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "rylIy3R9K7",
+            "title": "Understand the dynamics of GANs via Primal-Dual Optimization",
+            "baseline_rougeL_f1": 0.11267605633802816,
+            "finetuned_rougeL_f1": 0.8923076923076922,
+            "rougeL_f1_delta": 0.7796316359696641,
+            "baseline_prediction": "Generative adversarial network (GAN) is one of the best known unsupervised learning techniques today due to its superior ability to learn data distributions. The tremendous amount of time it takes to run the training algorithm and its sensitivity to hyper-parameter tuning have been haunting researchers in this area.",
+            "finetuned_prediction": "We study the dynamics of GANs and show that, with proper stepsize choice, the widely used first-order iterative algorithm in training GANs would in fact converge to a stationary solution with a sublinear rate.",
+            "references": [
+                "We show that, with a proper stepsize choice, the widely used first-order iterative algorithm in training GANs would in fact converge to a stationary solution with a sublinear rate.",
+                "This paper uses GANs and multi-task learning to provide a convergence guarantee for primal-dual algorithms on certain min-max problems.",
+                "Analyses the learning dynamics of GANs by formulating the problem as a primal-dual optimisation problem by assuming a limited class of models"
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "HJDUjKeA-",
+            "title": "Learning objects from pixels",
+            "baseline_rougeL_f1": 0.27692307692307694,
+            "finetuned_rougeL_f1": 1.0,
+            "rougeL_f1_delta": 0.7230769230769231,
+            "baseline_prediction": "We construct a differentiable mapping from an image to a discrete tabular list of objects, where each object consists of a differentiable position, feature vector, and scalar presence value that allows the representation to be learnt using an attention mechanism.",
+            "finetuned_prediction": "We show how discrete objects can be learnt in an unsupervised fashion from pixels, and how to perform reinforcement learning using this object representation.",
+            "references": [
+                "We show how discrete objects can be learnt in an unsupervised fashion from pixels, and how to perform reinforcement learning using this object representation.",
+                "A method for learning object representations from pixels for doing reinforcement learning. ",
+                "The paper proposes a neural architecture to map video streams to a discrete collection of objects, without human annotations, using an unsupervised pixel reconstruction loss. "
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "SySisz-CW",
+            "title": "On the difference between building and extracting patterns: a causal analysis of deep generative models.",
+            "baseline_rougeL_f1": 0.16666666666666669,
+            "finetuned_rougeL_f1": 0.7999999999999999,
+            "rougeL_f1_delta": 0.6333333333333333,
+            "baseline_prediction": "Generative models are important tools to capture and investigate the properties of complex empirical data. Recent developments such as Generative Adversarial Networks (GANs) and Variational Auto-Encoders (VAEs) use two very similar, but textitreverse, deep convolutional architectures.",
+            "finetuned_prediction": "We exploit the causality principle of independence of mechanisms to quantify how the weights of successive convolutional layers adapt to each other.",
+            "references": [
+                "We use causal inference to characterise the architecture of generative models",
+                "This paper examines the nature of convolutional filters in the encoder and a decoder of a VAE, and a generator and a discriminator of a GAN.",
+                "This work exploits the causality principle to quantify how the weights of successive layers adapt to each other."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "ByePUo05K7",
+            "title": "What a difference a pixel makes: An empirical examination of features used by CNNs for categorisation",
+            "baseline_rougeL_f1": 0.15873015873015875,
+            "finetuned_rougeL_f1": 0.75,
+            "rougeL_f1_delta": 0.5912698412698413,
+            "baseline_prediction": "Convolutional neural networks were inspired by human vision and, in some settings, achieve a performance comparable to human object recognition. This has lead to the speculation that both systems use similar mechanisms to perform recognition.",
+            "finetuned_prediction": "We conducted a series of simulations that show that there is a fundamental difference between human vision and CNNs: while object recognition in humans relies on analysing shape, CNNs do not have such a shape-bias.",
+            "references": [
+                "This study highlights a key difference between human vision and CNNs: while object recognition in humans relies on analysing shape, CNNs do not have such a shape-bias.",
+                "Seeks to establish via a series of well-designed experiments that CNNs trained for image classification don’t encode shape-bias like human vision.",
+                "This paper highlights the fact that CNNs will not necessarily learn to recognize objects based on their shape and shows they will overfeat to noise based features."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "rJVruWZRW",
+            "title": "Dense Recurrent Neural Network with Attention Gate",
+            "baseline_rougeL_f1": 0.15384615384615383,
+            "finetuned_rougeL_f1": 0.7368421052631579,
+            "rougeL_f1_delta": 0.582995951417004,
+            "baseline_prediction": "We propose an attention gate, which controls gradient flows by approximation.",
+            "finetuned_prediction": "We propose the dense RNN, which has the fully connections from each hidden state to multiple preceding hidden states.",
+            "references": [
+                "Dense RNN that has fully connections from each hidden state to multiple preceding hidden states of all layers directly.",
+                "Proposes a new RNN architecture that models long-term dependencies better, can learn multiscale representation of sequential data, and sidestep the gradients problem by using parametrized gating units.",
+                "This paper proposes a fully connected dense RNN architecture with gated connections to every layer and preceding layer connections, and it's results on PTB charcter-level modelling task."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "H1GaLiAcY7",
+            "title": "Learning to Separate Domains in Generalized Zero-Shot and Open Set Learning: a probabilistic perspective",
+            "baseline_rougeL_f1": 0.3050847457627119,
+            "finetuned_rougeL_f1": 0.8823529411764706,
+            "rougeL_f1_delta": 0.5772681954137586,
+            "baseline_prediction": "We propose a domain division algorithm to split the testing instances into known, unknown and uncertain domains. We propose a domain division algorithm to split the testing instances into known and unknown domains.",
+            "finetuned_prediction": "This paper studies the problem of domain division which aims to segment instances drawn from different probabilistic distributions.",
+            "references": [
+                " This paper studies the problem of domain division by segmenting instances drawn from different probabilistic distributions.  ",
+                "This paper deals with the problem of novelty recognition in open set learning and generalized zero-shot learning and proposes a possible solution",
+                "An approach to domain separation based on bootstrapping to identify similarity cutoff thresholds for known classes, followed by a Kolmogorov-Smirnoff test to refine the bootstrapped in-distribution zones.",
+                "Proposes to introduce a new domain, the uncertain domain, to better handle the division between seen/unseen domains in open-set and generalized zero-shot learning"
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "HkzL4hR9Ym",
+            "title": "Shaping representations through communication",
+            "baseline_rougeL_f1": 0.2413793103448276,
+            "finetuned_rougeL_f1": 0.7368421052631579,
+            "rougeL_f1_delta": 0.49546279491833023,
+            "baseline_prediction": "We cast the representation learning problem in terms of learning to communicate. We cast the representation learning problem in terms of learning to communicate.",
+            "finetuned_prediction": "We introduce community-based autoencoders in which multiple encoders and decoders collectively learn representations.",
+            "references": [
+                "Motivated by theories of language and communication, we introduce community-based autoencoders, in which multiple encoders and decoders collectively learn structured and reusable representations.",
+                "The authors tackle the problem of representation learning, aim to build reusable and structured represenation, argue co-adaptation between encoder and decoder in traditional AE yields poor representation, and introduce community based auto-encoders.",
+                "The paper presents a community based autoencoder framework to address co-adaptation of encoders and decoders and aims at constructing better representations."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "HJcSzz-CZ",
+            "title": "Meta-Learning for Semi-Supervised Few-Shot Classification",
+            "baseline_rougeL_f1": 0.37037037037037035,
+            "finetuned_rougeL_f1": 0.8636363636363635,
+            "rougeL_f1_delta": 0.4932659932659932,
+            "baseline_prediction": "We advance this few-shot classification paradigm towards a scenario where unlabeled examples are also available within each episode. We propose novel extensions of Prototypical Networks to learn to leverage the unlabeled examples successfully.",
+            "finetuned_prediction": "We propose new extensions of Prototypical Networks (Snell et al., 2017) that are augmented with the ability to use unlabeled examples when producing prototypes",
+            "references": [
+                "We propose novel extensions of Prototypical Networks that are augmented with the ability to use unlabeled examples when producing prototypes.",
+                "This paper is an extension of a prototypical network that considers employing the unlabeled examples available to help train each episode",
+                "Studies the problem of semi-supervised few-shot classification by extending the prototypical networks into the setting of semi-supervised learning with example from distractor classes",
+                "Extends the Prototypical Network to the semi-supervised setting by updating prototypes using assigned pseudo-labels, dealing with distractors, and weighing samples using distance to the original prototypes."
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "HJlQfnCqKX",
+            "title": "Predicting the Generalization Gap in Deep Networks with Margin Distributions",
+            "baseline_rougeL_f1": 0.2105263157894737,
+            "finetuned_rougeL_f1": 0.6896551724137931,
+            "rougeL_f1_delta": 0.4791288566243195,
+            "baseline_prediction": "We propose a measure based on the concept of margin distribution, which are the distances of training points to the decision boundary.",
+            "finetuned_prediction": "We propose a measure to predict the generalization gap in deep neural networks.",
+            "references": [
+                "We develop a new scheme to predict the generalization gap in deep networks with high accuracy.",
+                "Authors suggest using a geometric margin and layer-wise margin distribution for predicting generalization gap.",
+                "Empirically shows an interesting connection between the proposed margin statistics and the generalization gap, which can be used to provide some prescriptive insights towards understanding generalization in deep neural nets. "
+            ],
+            "reference_count": 3
+        }
+    ],
+    "top_10_regressions": [
+        {
+            "paper_id": "SJyVzQ-C-",
+            "title": "Fraternal Dropout",
+            "baseline_rougeL_f1": 0.7042253521126761,
+            "finetuned_rougeL_f1": 0.17777777777777778,
+            "rougeL_f1_delta": -0.5264475743348983,
+            "baseline_prediction": "We propose a simple technique called fraternal dropout that takes advantage of dropout to achieve this goal. We propose to train two identical copies of an RNN (that share parameters) with different dropout masks while minimizing the difference between their (pre-softmax) predictions.",
+            "finetuned_prediction": "We propose a simple technique called fraternal dropout that takes advantage of dropout to achieve this goal.",
+            "references": [
+                "We propose to train two identical copies of an recurrent neural network (that share parameters) with different dropout masks while minimizing the difference between their (pre-softmax) predictions.",
+                "Presents Fraternal dropout as an improvement over Expectation-linear dropout in terms of convergence, and demonstrates the utility of Fraternal dropout on a number of tasks and datasets."
+            ],
+            "reference_count": 2
+        },
+        {
+            "paper_id": "Sk6fD5yCb",
+            "title": "Espresso: Efficient Forward Propagation for Binary Deep Neural Networks",
+            "baseline_rougeL_f1": 0.6296296296296297,
+            "finetuned_rougeL_f1": 0.17391304347826086,
+            "rougeL_f1_delta": -0.4557165861513688,
+            "baseline_prediction": "Espresso is a compact, yet powerful library written in C/CUDA that features all the functionalities required for the forward propagation of CNNs, in a binary file less than 400KB, without external dependencies.",
+            "finetuned_prediction": "We show how Convolutional Neural Networks can be implemented using binary representations.",
+            "references": [
+                "state-of-the-art computational performance implementation of binary neural networks",
+                "The paper presents a library written in C/CUDA that features all the functionalities required for the forward propagation of BCNNs",
+                "This paper builds on Binary-NET and expands it to CNN architectures, provides optimizations that improve the speed of the forward pass, and provides optimized code for Binary CNN."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "rkl42iA5t7",
+            "title": "NETWORK COMPRESSION USING CORRELATION ANALYSIS OF LAYER RESPONSES",
+            "baseline_rougeL_f1": 0.7234042553191489,
+            "finetuned_rougeL_f1": 0.28,
+            "rougeL_f1_delta": -0.44340425531914884,
+            "baseline_prediction": "PFA exploits the intrinsic correlation between filter responses within network layers to recommend a smaller network footprint.",
+            "finetuned_prediction": "We propose a compression algorithm for neural network compression that achieves a compression rate of 8x, 3x, and 1.4x.",
+            "references": [
+                "We propose an easy to implement, yet effective method for neural network compression. PFA exploits the intrinsic correlation between filter responses within network layers to recommend a smaller network footprints.",
+                "Proposes to prune convolutional networks by analyzing the observed correlation between the filters of a same layer as expressed by the eigenvalue spectrum of their covariance matrix.",
+                "This paper introduces an approach to compressing neural networks by looking at the correlation of filter responses in each layer via two strategies.",
+                "This paper proposes a compression method based on spectral analysis"
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "SklzIjActX",
+            "title": "HIGHLY EFFICIENT 8-BIT LOW PRECISION INFERENCE OF CONVOLUTIONAL NEURAL NETWORKS",
+            "baseline_rougeL_f1": 0.9285714285714286,
+            "finetuned_rougeL_f1": 0.5283018867924527,
+            "rougeL_f1_delta": -0.4002695417789759,
+            "baseline_prediction": "A general technique toward 8-bit low precision inference of convolutional neural networks.",
+            "finetuned_prediction": "This paper presents a general technique toward 8-bit low precision inference of convolutional neural networks, including 1) channel-wise scale factors of weights, especially for deep learning, 2) Winograd convolution, and 3) topology-wise 8-bit support.",
+            "references": [
+                "We present a general technique toward 8-bit low precision inference of convolutional neural networks. ",
+                "This paper designs a system to automatically quantize the CNN pretrained models"
+            ],
+            "reference_count": 2
+        },
+        {
+            "paper_id": "rye7IMbAZ",
+            "title": " Explicit Induction Bias for Transfer Learning with Convolutional Networks",
+            "baseline_rougeL_f1": 0.4827586206896553,
+            "finetuned_rougeL_f1": 0.15384615384615383,
+            "rougeL_f1_delta": -0.3289124668435015,
+            "baseline_prediction": "Inductive transfer learning, fine-tuning pre-trained convolutional networks substantially outperforms training from scratch. However, besides the initialization with the pre-trained model and the early stopping, there is no mechanism in fine-tuning for retaining the features learned on the source task.",
+            "finetuned_prediction": "We investigate several regularization schemes that explicitly promote the similarity of the final solution with the initial model.",
+            "references": [
+                "In inductive transfer learning, fine-tuning pre-trained convolutional networks substantially outperforms training from scratch.",
+                "Addresses the problem of transfer learning in deep networks and proposes to have a regularization term that penalizes divergence from initialization.",
+                "Proposes an analysis on different adaptive regularization techniques for deep transfer learning, specifically focusing on the use of an L@-SP condition"
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "H1xmqiAqFm",
+            "title": "Investigating CNNs' Learning Representation under label noise",
+            "baseline_rougeL_f1": 0.5142857142857143,
+            "finetuned_rougeL_f1": 0.25,
+            "rougeL_f1_delta": -0.26428571428571435,
+            "baseline_prediction": "CNNs are more robust to class-independent label noise than class-independent label noise.",
+            "finetuned_prediction": "We investigate the behavior of CNNs under class-dependent label noise, which is generated based on the conceptual distance between classes of a large dataset.",
+            "references": [
+                "Are CNNs robust or fragile to label noise? Practically, robust.",
+                "The authors challenge the CNNs robustness to label noise using ImageNet 1k tree of WordNet.",
+                "An analysis of convolutional neural network model performance when class dependent and class independent noise is introduced",
+                "Demonstrates that CNNs are more robust to class-relevant label noise and argues that real-world noise should be class-relevant"
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "BJg_fnRqF7",
+            "title": "Deep clustering based on a mixture of autoencoders",
+            "baseline_rougeL_f1": 0.6341463414634146,
+            "finetuned_rougeL_f1": 0.3703703703703704,
+            "rougeL_f1_delta": -0.26377597109304424,
+            "baseline_prediction": "We propose a Deep Autoencoder Mixture Clustering algorithm based on a mixture of deep autoencoders where each cluster is represented by an autoencoder.",
+            "finetuned_prediction": "We propose a Deep Autoencoder Mixture Clustering (DAMIC) algorithm.",
+            "references": [
+                "We propose a deep clustering method where instead of a centroid each cluster is represented by an autoencoder",
+                "Presents deep clustering based on a mixture of autoencoders, where data points are allocated to a cluster based the representation error if the autoencoder network were used to represent it.",
+                "A deep clustering approach that uses an autoencoder framework to learn a low-dimensional embedding of the data simultaneously while clustering data using a deep neural network.",
+                "A deep clustering method which represents each cluster with different auto-encoders, works in an end-to-end manner, and also can be used to cluster new incoming data without redoing the whole clustering procedure."
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "HknbyQbC-",
+            "title": "Generating Adversarial Examples with Adversarial Networks",
+            "baseline_rougeL_f1": 0.761904761904762,
+            "finetuned_rougeL_f1": 0.5,
+            "rougeL_f1_delta": -0.261904761904762,
+            "baseline_prediction": "We propose AdvGAN to generate adversarial examples with generative adversarial networks. We propose AdvGAN in both semi-whitebox and black-box attack settings.",
+            "finetuned_prediction": "We propose AdvGAN to generate adversarial examples with generative adversarial networks, which can learn and approximate the distribution of original instances.",
+            "references": [
+                "We propose to generate adversarial example based on generative adversarial networks in a semi-whitebox and black-box settings.",
+                "Describes AdvGAN, a conditional GAN plus adversarial loss, and evaluates AdvGAN on semi-white box and black box setting, reporting state-of-art results.",
+                "This paper proposes a way of generating adversarial examples that fool classification systems and wins MadryLab's mnist challenge."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "BkltNhC9FX",
+            "title": "Posterior Attention Models for Sequence to Sequence Learning",
+            "baseline_rougeL_f1": 0.34782608695652173,
+            "finetuned_rougeL_f1": 0.1095890410958904,
+            "rougeL_f1_delta": -0.23823704586063132,
+            "baseline_prediction": "Posterior Attention Models rely on attention for mapping structured inputs to sequences.",
+            "finetuned_prediction": "We present an alternative architecture called Posterior Attention Models that after a principled factorization of the full joint distribution of the attention and output variables, proposes two major changes. First, the position where attention is marginalized is changed from the input to the output. Second, the attention propagated to the next decoding stage is a posterior attention distribution conditioned on the output.",
+            "references": [
+                "Computing attention based on posterior distribution leads to more meaningful attention and better performance",
+                "This paper proposes a sequence to sequence model where attention is treated as a latent variable, and derives novel inference procedures for this model, obtaining improvements in machine translation and morphological inflection generation tasks.",
+                "This paper presents a novel posterior attention model for seq2seq problems"
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "BkgGmh09FQ",
+            "title": "Understanding Opportunities for Efficiency in Single-image Super Resolution Networks",
+            "baseline_rougeL_f1": 0.5384615384615385,
+            "finetuned_rougeL_f1": 0.3333333333333333,
+            "rougeL_f1_delta": -0.20512820512820523,
+            "baseline_prediction": "We present an early systematic study of system resource efficiency for super-resolution for SR.",
+            "finetuned_prediction": "We perform a systematic study of system resource efficiency for super-resolution images in the context of a variety of architectural and low-precision approaches.",
+            "references": [
+                "We build an understanding of resource-efficient techniques on Super-Resolution",
+                "The paper proposes a detailed empirical evaluation of the trade-offs achieved by various convolutional neural networks on the super resolution problem.",
+                "This paper proposed to improve the system resource efficiency for super resolution networks."
+            ],
+            "reference_count": 3
+        }
+    ],
+    "10_representative_examples": [
+        {
+            "paper_id": "SJyVzQ-C-",
+            "title": "Fraternal Dropout",
+            "baseline_rougeL_f1": 0.7042253521126761,
+            "finetuned_rougeL_f1": 0.17777777777777778,
+            "rougeL_f1_delta": -0.5264475743348983,
+            "baseline_prediction": "We propose a simple technique called fraternal dropout that takes advantage of dropout to achieve this goal. We propose to train two identical copies of an RNN (that share parameters) with different dropout masks while minimizing the difference between their (pre-softmax) predictions.",
+            "finetuned_prediction": "We propose a simple technique called fraternal dropout that takes advantage of dropout to achieve this goal.",
+            "references": [
+                "We propose to train two identical copies of an recurrent neural network (that share parameters) with different dropout masks while minimizing the difference between their (pre-softmax) predictions.",
+                "Presents Fraternal dropout as an improvement over Expectation-linear dropout in terms of convergence, and demonstrates the utility of Fraternal dropout on a number of tasks and datasets."
+            ],
+            "reference_count": 2
+        },
+        {
+            "paper_id": "rJWechg0Z",
+            "title": "Minimal-Entropy Correlation Alignment for Unsupervised Deep Domain Adaptation",
+            "baseline_rougeL_f1": 0.26315789473684204,
+            "finetuned_rougeL_f1": 0.22727272727272724,
+            "rougeL_f1_delta": -0.0358851674641148,
+            "baseline_prediction": "Unsupervised domain adaptation with a novel deep learning approach aims at achieving optimal alignment of second order statistics between source and target domains.",
+            "finetuned_prediction": "We propose a novel deep learning approach which leverages our finding that entropy minimization is induced by the optimal alignment of second order statistics between source and target domains.",
+            "references": [
+                "A new unsupervised deep domain adaptation technique which efficiently unifies correlation alignment and entropy minimization",
+                "Improves the correlation alignment approach to domain adaptation by replacing the Euclidean distance with the geodesic Log-Euclidean distance between two covariance matices, and automatically selecting the balancing cost by the entropy on the target domain.",
+                "Proposal for minimal-entropy correlation alignment, an unsupervised domain adaptation algorithm which links together entropy minimization and correlation alignment methods."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "HkxKH2AcFm",
+            "title": "Towards GAN Benchmarks Which Require Generalization",
+            "baseline_rougeL_f1": 0.18750000000000003,
+            "finetuned_rougeL_f1": 0.17777777777777778,
+            "rougeL_f1_delta": -0.009722222222222243,
+            "baseline_prediction": "Neural network divergences (NNDs) are defined in terms of a neural network trained to distinguish between distributions.",
+            "finetuned_prediction": "We use neural network divergences (NNDs), which are defined in terms of a neural network trained to distinguish between distributions.",
+            "references": [
+                "We argue that GAN benchmarks must require a large sample from the model to penalize memorization and investigate whether neural network divergences have this property.",
+                "Authors propose criterion for evaluating the quality of samples produced by a Generative Adversarial Network."
+            ],
+            "reference_count": 2
+        },
+        {
+            "paper_id": "SJtChcgAW",
+            "title": "Cheap DNN Pruning with Performance Guarantees ",
+            "baseline_rougeL_f1": 0.45454545454545453,
+            "finetuned_rougeL_f1": 0.45454545454545453,
+            "rougeL_f1_delta": 0.0,
+            "baseline_prediction": "We propose a cheap pruning algorithm based on difference of convex optimisation.",
+            "finetuned_prediction": "We propose a cheap pruning algorithm based on difference of convex optimisation.",
+            "references": [
+                "A fast pruning algorithm for fully connected DNN layers with theoretical analysis of degradation in Generalisation Error.",
+                "Presents a cheap pruning algorithm for dense layers of DNNs.",
+                "Proposes a solution to the problem of pruning DNNs by posing the Net-trim objective function as a Difference of convex(DC) function."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "HyunpgbR-",
+            "title": "Structured Exploration via Hierarchical Variational Policy Networks",
+            "baseline_rougeL_f1": 0.25,
+            "finetuned_rougeL_f1": 0.2631578947368421,
+            "rougeL_f1_delta": 0.01315789473684209,
+            "baseline_prediction": "We propose a hierarchical approach to structured exploration to improve the sample efficiency of on-policy exploration in large state-action spaces.",
+            "finetuned_prediction": "A hierarchical approach to structured exploration to improve the sample efficiency of on-policy exploration in large state-action spaces.",
+            "references": [
+                "Make deep reinforcement learning in large state-action spaces more efficient using structured exploration with deep hierarchical policies.",
+                "A method to coordinate agent behaviour by using policies that have shared latent structure, a variational policy optimization method to optimize the coordinated policies, and a derivation of the authors' variational, hierarchical update.",
+                "This paper suggests an algorithmic innovation consisting of hierarchical latent variables for coordinated exploration in multi-agent settings"
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "r1e3WW5aTX",
+            "title": "Learning Relation Representations from Word Representations",
+            "baseline_rougeL_f1": 0.21276595744680854,
+            "finetuned_rougeL_f1": 0.2553191489361702,
+            "rougeL_f1_delta": 0.04255319148936165,
+            "baseline_prediction": "Learning relation representations using a feed-forward neural network that performs relation prediction.",
+            "finetuned_prediction": "We propose a method for learning relation representations using a feed-forward neural network that performs relation prediction",
+            "references": [
+                "Identifying the relations that connect words is important for various NLP tasks. We model relation representation as a supervised learning problem and learn parametrised operators that map pre-trained word embeddings to relation representations.",
+                "This paper presents a novel method for representing lexical relations as vectors using just pre-trained word embeddings and a novel loss function operating over pairs of word pairs.",
+                "A novel solution to the relation compositon problem when you already have pre trained word/entity embeddings and are interested only in learning to compose relation representations."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "r1NYjfbR-",
+            "title": "Generative networks as inverse problems with Scattering transforms",
+            "baseline_rougeL_f1": 0.23728813559322032,
+            "finetuned_rougeL_f1": 0.31818181818181823,
+            "rougeL_f1_delta": 0.08089368258859791,
+            "baseline_prediction": "Generative Adversarial Nets and Variational Auto-Encoders provide impressive image generations from Gaussian white noise. We compute deep convolutional network generators by inverting a fixed embedding operator.",
+            "finetuned_prediction": "We compute deep convolutional network generators by inverting a fixed embedding operator.",
+            "references": [
+                "We introduce generative networks that do not require to be learned with a discriminator or an encoder; they are obtained by inverting a special embedding operator defined by a wavelet Scattering transform.",
+                "Introduces scattering transforms as image generative models in the context of Generative Adversarial Networks and suggest why they could be seen as Gaussianization transforms with controlled information loss and invertibility. ",
+                "The paper proposes a generative model for images that does no require to learn a discriminator (as in GAN’s) or learned embedding."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "BJGVX3CqYm",
+            "title": "Mixed Precision Quantization of ConvNets via Differentiable Neural Architecture Search",
+            "baseline_rougeL_f1": 0.3,
+            "finetuned_rougeL_f1": 0.4285714285714286,
+            "rougeL_f1_delta": 0.12857142857142861,
+            "baseline_prediction": "We explore a new dimension of the design space and propose a novel neural architecture search framework to efficiently explore its exponential search space with gradient-based optimization.",
+            "finetuned_prediction": "We explore a new dimension of the design space: quantizing different layers with different bit-widths.",
+            "references": [
+                "A novel differentiable neural architecture search framework for mixed quantization of ConvNets.",
+                "The authors introduce a new method for neural architecture search which selects the precision quantization of weights at each neural network layer, and use it in the context of network compression.",
+                "The paper presents a new approach in network quantization by quantizing different layers with different bit-widths and introduces a new differentiable neural architecture search framework."
+            ],
+            "reference_count": 3
+        },
+        {
+            "paper_id": "HylTXn0qYX",
+            "title": "Efficiently testing local optimality and escaping saddles for ReLU networks",
+            "baseline_rougeL_f1": 0.523076923076923,
+            "finetuned_rougeL_f1": 0.7391304347826085,
+            "rougeL_f1_delta": 0.21605351170568554,
+            "baseline_prediction": "We provide a theoretical algorithm for checking local optimality and escaping saddles at nondifferentiable points of empirical risks of two-layer ReLU networks. Our algorithm receives any parameter value and returns: local minimum, second-order stationary point, or a strict descent direction.",
+            "finetuned_prediction": "We provide a theoretical algorithm for checking local optimality and escaping saddles at nondifferentiable points of empirical risks of two-layer ReLU networks.",
+            "references": [
+                "A theoretical algorithm for testing local optimality and extracting descent directions at nondifferentiable points of empirical risks of one-hidden-layer ReLU networks.",
+                "Proposes an algorithm to check whether a given point is a generalized second-order stationary point.",
+                "A theoretical algorithm, involving solving convex and non-convex quadratic programs, for checking local optimality and escaping saddles when training two-layer ReLU networks.",
+                "Author proposes a method to check if a point is a stationary point or not and then classify stationary points as either local min or second-order stationary"
+            ],
+            "reference_count": 4
+        },
+        {
+            "paper_id": "B1g6XnCcKQ",
+            "title": "Object-Contrastive Networks: Unsupervised Object Representations",
+            "baseline_rougeL_f1": 0.10810810810810811,
+            "finetuned_rougeL_f1": 0.9333333333333333,
+            "rougeL_f1_delta": 0.8252252252252252,
+            "baseline_prediction": "Unsupervised embeddings enable robots to self-supervise in previously unseen environments.",
+            "finetuned_prediction": "We present an unsupervised approach for learning disentangled representations of objects entirely from unlabeled monocular videos.",
+            "references": [
+                "An unsupervised approach for learning disentangled representations of objects entirely from unlabeled monocular videos.",
+                "Designs a feature representation from video sequences captured from a scene from different view points.",
+                "Proposal for an unsupervised representation learning method for visual inputs that incorporates a metric learning approach pulling nearest neighbor pairs of image patches close in embedding space while pushing apart other pairs.",
+                "This paper explores self-supervised learning of object representations, with the main idea to encourage objects with similar features to get further ‘attracted’ to each other."
+            ],
+            "reference_count": 4
+        }
+    ]
+}

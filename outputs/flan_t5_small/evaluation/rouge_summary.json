@@ -1,0 +1,24 @@
+{
+    "model": "google/flan-t5-small (fine-tuned)",
+    "evaluation_dataset": "SciTLDR-A test",
+    "number_of_examples": 618,
+    "reference_aggregation": "Maximum F1 across references, separately for each ROUGE metric",
+    "aggregation": "Macro average across test examples",
+    "rouge": {
+        "rouge1": {
+            "precision": 0.4488326935928557,
+            "recall": 0.46583715124116193,
+            "fmeasure": 0.43797761051211764
+        },
+        "rouge2": {
+            "precision": 0.2356451983292281,
+            "recall": 0.2440693188108229,
+            "fmeasure": 0.22774335156703623
+        },
+        "rougeL": {
+            "precision": 0.3787419447072882,
+            "recall": 0.39449900507336594,
+            "fmeasure": 0.36990553118657116
+        }
+    }
+}

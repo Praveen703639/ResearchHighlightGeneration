@@ -1,0 +1,21 @@
+{
+    "evaluation_method": "Best-reference ROUGE: independently select the reference with the highest F1 for each metric, then macro-average precision, recall, and F1 across test papers.",
+    "evaluated_papers": 618,
+    "metrics": {
+        "rouge1": {
+            "precision": 0.3496564206080181,
+            "recall": 0.4710647530162625,
+            "f1": 0.38015465900180023
+        },
+        "rouge2": {
+            "precision": 0.16634546614765539,
+            "recall": 0.23284200224426418,
+            "f1": 0.17975238084142214
+        },
+        "rougeL": {
+            "precision": 0.2818687710421048,
+            "recall": 0.3848641670481923,
+            "f1": 0.3067297286038231
+        }
+    }
+}

@@ -1,0 +1,56 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Generated datasets and tokenization caches
+data/raw/
+data/processed/
+data/tokenized/
+
+# Large trained model artifacts
+outputs/**/checkpoints/
+outputs/**/final_model/
+outputs/**/logs/
+checkpoints/
+
+# Temporary backup files
+*.bak
+*.bak_*
+
+# Local environment and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Windows temporary files
+*.tmp
+*.temp
+~$*
+
+# Local investigation and debugging artifacts
+inspect_existing_analysis.py
+trainer_init_source.txt

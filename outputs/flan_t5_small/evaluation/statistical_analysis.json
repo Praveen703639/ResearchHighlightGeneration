@@ -1,0 +1,20 @@
+{
+    "classification_epsilon": 1e-12,
+    "classification_rule": "improved if delta > epsilon; regressed if delta < -epsilon; otherwise unchanged",
+    "test_papers": 618,
+    "bootstrap_iterations": 10000,
+    "random_seed": 42,
+    "mean_delta": 0.06317580258274808,
+    "median_delta": 0.025096262578548828,
+    "standard_deviation": 0.13942619953192428,
+    "bootstrap_95_percent_confidence_interval": {
+        "lower": 0.0524050197916237,
+        "upper": 0.07408998691349354
+    },
+    "improved": 386,
+    "regressed": 161,
+    "unchanged": 71,
+    "improved_percentage": 62.45954692556634,
+    "regressed_percentage": 26.051779935275082,
+    "unchanged_percentage": 11.488673139158575
+}

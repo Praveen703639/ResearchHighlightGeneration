@@ -1,0 +1,38 @@
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+MODEL_NAME = "google/flan-t5-small"
+
+TRAIN_DATA_DIR = ROOT / "data" / "tokenized" / "train"
+DEV_DATA_DIR = ROOT / "data" / "tokenized" / "dev"
+
+OUTPUT_DIR = ROOT / "outputs" / "flan_t5_small"
+CHECKPOINT_DIR = OUTPUT_DIR / "checkpoints"
+LOG_DIR = OUTPUT_DIR / "logs"
+
+MAX_SOURCE_LENGTH = 512
+MAX_TARGET_LENGTH = 96
+
+NUM_TRAIN_EPOCHS = 5
+
+PER_DEVICE_TRAIN_BATCH_SIZE = 1
+PER_DEVICE_EVAL_BATCH_SIZE = 1
+GRADIENT_ACCUMULATION_STEPS = 8
+
+LEARNING_RATE = 5e-5
+WEIGHT_DECAY = 0.01
+WARMUP_RATIO = 0.1
+LR_SCHEDULER_TYPE = "linear"
+
+FP16 = False
+ACTIVATION_CHECKPOINTING = True
+
+MAX_GRAD_NORM = 1.0
+
+SEED = 42
+
+LOGGING_STEPS = 25
+SAVE_TOTAL_LIMIT = 2
+
+NUM_WORKERS = 0
