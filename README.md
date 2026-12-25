@@ -126,20 +126,20 @@ All values below are from the documented evaluation on the **618-example SciTLDR
 
 ### 📚 QUICK NAVIGATION
 
-- [Project Overview](#01-project-overview)
-- [Model and Dataset](#02-model-and-dataset)
-- [Project Structure](#03-project-structure)
-- [Environment Setup](#04-environment-setup)
-- [Dataset Preparation](#05-dataset-preparation)
-- [Model Training](#06-model-training)
-- [Model Evaluation](#07-model-evaluation)
-- [Baseline Comparison](#08-baseline-comparison)
-- [Statistical Analysis](#09-statistical-analysis)
-- [Streamlit Application](#10-streamlit-application)
-- [Automated Testing](#11-automated-testing)
-- [Limitations and Future Work](#12-limitations-and-future-work)
-- [Reproducibility](#13-reproducibility)
-- [Project Information](#14-project-information)
+- [Project Overview](#-01-project-overview)
+- [Model and Dataset](#-02-model-and-dataset)
+- [Project Structure](#-03-project-structure)
+- [Environment Setup](#-04-environment-setup)
+- [Dataset Preparation](#-05-dataset-preparation)
+- [Model Training](#-06-model-training)
+- [Model Evaluation](#-07-model-evaluation)
+- [Baseline Comparison](#-08-baseline-comparison)
+- [Statistical Analysis](#-09-statistical-analysis)
+- [Streamlit Application](#-10-streamlit-application)
+- [Automated Testing](#-11-automated-testing)
+- [Limitations and Future Work](#-12-limitations-and-future-work)
+- [Reproducibility](#-13-reproducibility)
+- [Project Information](#-14-project-information)
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" alt="section divider"/>
 
