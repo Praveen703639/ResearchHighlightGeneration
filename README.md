@@ -134,6 +134,7 @@ All values below are from the documented evaluation on the **618-example SciTLDR
 - [Model Training](#-06-model-training)
 - [Model Evaluation](#-07-model-evaluation)
 - [Baseline Comparison](#-08-baseline-comparison)
+- [Published SciTLDR Research Comparison](#-published-scitldr-research-comparison)
 - [Statistical Analysis](#-09-statistical-analysis)
 - [Streamlit Application](#-10-streamlit-application)
 - [Automated Testing](#-11-automated-testing)
@@ -439,6 +440,22 @@ The fine-tuned model is compared against the original pretrained `google/flan-t5
 Fine-tuning improved F1 scores across all three ROUGE metrics. These results measure lexical overlap and do not independently establish factual correctness or human preference.
 
 Baseline predictions and comparison results are stored under `outputs/flan_t5_small/evaluation/`.
+
+
+### 📚 Published SciTLDR Research Comparison
+
+We also place our abstract-based FLAN-T5-small results in the context of the original SciTLDR research by Cachola et al. (2020).
+
+| Model / system | Input | ROUGE-1 | ROUGE-2 | ROUGE-L |
+|---|---|---:|---:|---:|
+| BART (Cachola et al., 2020) | Abstract | 43.3 | 20.8 | 35.0 |
+| CATTS (Cachola et al., 2020) | Abstract | 43.8 | 20.9 | 35.5 |
+| CATTS (Cachola et al., 2020) | Abstract + Introduction + Conclusion | 44.9 | 22.6 | 37.3 |
+| **Our fine-tuned FLAN-T5-small** | **Abstract** | **43.80** | **22.77** | **36.99** |
+
+*Scores are ROUGE F1 percentages. Our evaluation selects the highest-F1 reference separately for each metric and macro-averages across 618 test papers. The original paper reports maximum ROUGE over multiple references on its SciTLDR test setup. The reference pools and experimental details are not guaranteed to be identical; the CATTS abstract + introduction + conclusion row also uses more input context than our abstract-only system. Therefore, this is literature context rather than a controlled head-to-head comparison.*
+
+**Primary reference:** [Cachola et al. (2020), “TLDR: Extreme Summarization of Scientific Documents”](https://aclanthology.org/2020.findings-emnlp.428/). The detailed methodology and comparison notes are available in [docs/published_scitldr_comparison.md](docs/published_scitldr_comparison.md).
 
 ## 📐 09. STATISTICAL ANALYSIS
 
